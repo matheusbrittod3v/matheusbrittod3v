@@ -17,11 +17,10 @@
 
 Engenheiro de software focado em entender como sistemas funcionam por dentro e transformar ideias complexas em ferramentas práticas. Trabalho entre **sistemas de baixo nível, backend web, automação e IA aplicada** — combinando projetos autorais, contribuições open-source e estudos de compilação/engenharia reversa.
 
-### Foco atual & Open Source
+### Foco atual
 - **Sistemas & Performance:** Ferramentas de rede, baixo nível e WebAssembly em **Rust**, **C** e **C++**.
 - **Web & Produtos:** Aplicações e APIs com **PHP/Laravel**, **TypeScript/Bun**, **Vue/Nuxt** e **SQLite/PostgreSQL**.
 - **IA & Ferramentas para Agentes:** Bases de conhecimento, **MCP (Model Context Protocol)** e automação desktop.
-- **Open Source:** Contribuindo no ecossistema **[laravel/rust-framework](https://github.com/laravel/rust-framework)** e explorando ferramentas de código aberto.
 
 ---
 
